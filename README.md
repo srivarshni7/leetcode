@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1729-find-followers-count](https://github.com/srivarshni7/leetcode/tree/master/1729-find-followers-count) |
 | [1795-rearrange-products-table](https://github.com/srivarshni7/leetcode/tree/master/1795-rearrange-products-table) |
 | [1873-calculate-special-bonus](https://github.com/srivarshni7/leetcode/tree/master/1873-calculate-special-bonus) |
+| [1890-the-latest-login-in-2020](https://github.com/srivarshni7/leetcode/tree/master/1890-the-latest-login-in-2020) |
 ## Two Pointers
 |  |
 | ------- |
