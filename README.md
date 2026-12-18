@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/srivarshni7/leetcode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/srivarshni7/leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/srivarshni7/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/srivarshni7/leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/srivarshni7/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 ## Sorting
 |  |
@@ -443,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/srivarshni7/leetcode/tree/master/0392-is-subsequence) |
 | [0542-01-matrix](https://github.com/srivarshni7/leetcode/tree/master/0542-01-matrix) |
 | [0877-stone-game](https://github.com/srivarshni7/leetcode/tree/master/0877-stone-game) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/srivarshni7/leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Minimax
 |  |
 | ------- |
